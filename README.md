@@ -15,6 +15,7 @@ ReflexLab, tepki süresini ve kısa süreli hafızayı ölçen bir Windows masa�
 - [Proje yapısı](#proje-yapısı)
 - [Testler](#testler)
 - [Veri saklama](#veri-saklama)
+- [Yapay zeka kullanımı](#yapay-zeka-kullanımı)
 
 ## Özellikler
 
@@ -83,3 +84,11 @@ Kullanılan kütüphaneler: Tkinter, NumPy, Pandas, Matplotlib, Random, Time.
 ## Veri saklama
 
 Sonuçlar `%APPDATA%\ReflexLab\kayitlar.csv` dosyasında tutulur. Hiçbir veri internete gönderilmez.
+
+## Yapay zeka kullanımı
+
+Projenin geliştirme sürecinde Anthropic'in Claude adlı yapay zeka asistanından yardım alınmıştır. Uygulamanın ilk kodlarının oluşturulması, oyun mekaniklerinin geliştirilmesi, arayüz düzenlemeleri, hata ayıklama ve testlerin hazırlanması gibi aşamalarda kullanılmıştır.
+
+Ana uygulama Python ve Tkinter kullanılarak Windows masaüstü için geliştirilmiştir. EXE oluşturma dosyasının ve proje dokümantasyonunun hazırlanmasında da Claude'dan yararlanılmıştır.
+
+Kodlar geliştirme sürecinde incelenmiş ve ihtiyaçlara göre düzenlenmiştir. Birim testleri ve uygulamanın oyun akışları Windows ortamında tarafımdan test edilmiştir.
